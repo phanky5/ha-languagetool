@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Updated the base image to `meyay/languagetool:6.8-15` (still LanguageTool 6.8).
+
 ## 1.1.0
 
 - New option **Secret URL** for access from outside your home, for example

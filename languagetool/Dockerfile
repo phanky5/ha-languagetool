@@ -1,4 +1,4 @@
-ARG BUILD_FROM=meyay/languagetool:6.8-13
+ARG BUILD_FROM=meyay/languagetool:6.8-15
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
